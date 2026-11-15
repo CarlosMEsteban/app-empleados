@@ -19,13 +19,15 @@
             <img src="/equis.png" alt="Pedido Image" height="8" width="8"/>
         }
         Orden: {{ pedido.orden }} - Estrellas: {{ pedido.estrellas }} - Oro: {{ pedido.oro }} - Bfo: {{ pedido.getBfoTXT() }}  
-        <@if (! pedido.esTratado())
+        &nbsp;&nbsp;&nbsp;
+        @if (! pedido.esTratado())
         {
             <button (click)="tratarPedido(pedido)">Tratar Pedido</button> 
         }
-        aaaa<button (click)="eliminarPedido(pedido)">
+        ---
+        <button (click)="eliminarPedido(pedido)">
             <img src="/equis.png" alt="Pedido Image" height="20" width="20"/>
-        </button>bbbb
+        </button>
 
     </p>
     
