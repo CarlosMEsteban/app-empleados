@@ -18,7 +18,8 @@
         {
             <img src="/equis.png" alt="Pedido Image" height="8" width="8"/>
         }
-        Orden: {{ pedido.orden }} - Estrellas: {{ pedido.estrellas }} - Oro: {{ pedido.oro }} - Bfo: {{ pedido.getBfoTXT() }}  
+        Orden: {{ pedido.orden }} - Estrellas: {{ pedido.estrellas }} - Oro: {{ pedido.oro }} - Bfo:
+        <span [class.bfo-destacado]="pedido.bfo > 5000">{{ pedido.getBfoTXT() }}</span>
         &nbsp;&nbsp;&nbsp;
         @if (! pedido.esTratado())
         {
