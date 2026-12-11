@@ -20,6 +20,11 @@ export class IngredienteFaltaModel {
     {      
         return Math.max(0, this.tengo);
     }
+    aFabricar(): number
+    {
+      
+        return Math.max(0, this.cantidad - this.tengoMenosUnoACero());
+    }
 }
 
 // Firestore converter for IngredienteFaltaModel

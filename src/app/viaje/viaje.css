@@ -23,3 +23,15 @@
   background-color: red;
   transform: translate(-50%, -50%);
 }
+
+.postal-container {
+  position: absolute;
+  width: 100px;
+  transform: translate(-50%, -50%);
+}
+
+.postal-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+}

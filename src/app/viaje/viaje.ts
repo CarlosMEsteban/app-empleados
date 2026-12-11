@@ -34,6 +34,8 @@ const factorY = (yFinal - yInicial) / (latInicial - latFinal);
   styleUrl: './viaje.css'
 })
 export class Viaje implements OnInit {
+  readonly xFinal = xFinal;
+  readonly yFinal = yFinal;
   trackPoints: TrackPoint[] = [];
   drawnPoints: { x: number; y: number }[] = [];
   estaDibujando = false;
@@ -62,6 +64,8 @@ export class Viaje implements OnInit {
           await new Promise<void>(resolve => setTimeout(resolve, DRAW_DELAY_MS));
         }
       }
+
+      
     } finally {
       this.estaDibujando = false;
     }

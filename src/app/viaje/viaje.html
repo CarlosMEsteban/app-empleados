@@ -8,6 +8,13 @@
   (mouseleave)="posicionRaton = null"
 >
   <img src="/MapaSinChinchetas.jpeg" alt="Viaje a Alemania">
+  <div
+    class="postal-container"
+    [style.left.%]="xFinal"
+    [style.top.%]="yFinal"
+  >
+    <img src="/Postales/01PostalLuxemburgo.jpeg" alt="Postal de Luxemburgo">
+  </div>
     <span
       class="red-dot"
       [style.left.%]="70"
@@ -36,3 +43,6 @@
       Mueve el ratón sobre la imagen para ver su posición.
     }
 </output>
+
+
+
