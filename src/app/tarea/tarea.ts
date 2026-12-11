@@ -271,7 +271,7 @@ export class Tarea
   ponerTiempos()
   {
     const dTarea = this.nuevaTarea.dTarea.toUpperCase();
-    if (! dTarea.includes("PONER") && dTarea != "")
+    if (dTarea != "" && ! dTarea.includes("PONER") && ! dTarea.includes("COMPRAR"))
     {
       if (this.nuevaTarea.hInicio == "")
         this.nuevaTarea.hInicio = Fechas.obtenerHoraActualMasUno();
@@ -313,6 +313,10 @@ export class Tarea
         }
       }
       
+    }
+    else if (dTarea.includes("COMPRAR")){
+      if (this.nuevaTarea.hInicio == "")
+        this.nuevaTarea.hInicio = "07:00";
     }
   }
 
