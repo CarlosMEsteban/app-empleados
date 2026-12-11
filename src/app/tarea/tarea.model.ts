@@ -71,7 +71,7 @@ export class TareaModel
         return "Sale.png";
       else if (productoMay.includes("AZ") && productoMay.includes("CAR"))
         return "Azucarera.png";
-      else if (productoMay.includes("COMPR"))
+      else if (productoMay.includes("COMPRAR"))
         return "Comprar.png";
       else
         return "";
