@@ -320,6 +320,9 @@ export class Tarea
       if (this.nuevaTarea.hInicio == "")
         this.nuevaTarea.hInicio = "07:00";
     }
+    else if (dTarea.includes("PONER"))
+      if (this.nuevaTarea.hInicio == "")
+        this.nuevaTarea.hInicio = "08:00";
   }
 
 ponerTiemposLista(id?: string)
