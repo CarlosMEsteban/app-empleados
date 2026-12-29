@@ -11,6 +11,9 @@
       <button (click)="comoGasto(productoDeLista.cProductoId)">
             <img src="/siguiente.png" alt="Pedido Image" height="20" width="20"/>
           </button>
+      <button (click)="menosUno(productoDeLista.cProductoId)" class="btn btn-primary">
+          <img src="/menos1.jpg" alt="Menos" height="20" width="20"/>
+        </button>
       </p>
 
       @for (comoGasto of lComoGasto; track comoGasto.nombre) {

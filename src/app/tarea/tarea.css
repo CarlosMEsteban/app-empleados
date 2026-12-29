@@ -56,6 +56,13 @@
   color: wheat; /* para que el texto contraste */
   border: none;
 }
+
+.ardillas  {
+  background: radial-gradient(circle, #8B4513 0%, #DEB887 100%);
+  color: white; /* para que el texto contraste */
+  border: none;
+}
+
 .pase {
     background-color: #d6f0d6;
 }

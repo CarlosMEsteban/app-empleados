@@ -73,6 +73,8 @@ export class TareaModel
         return "Azucarera.png";
       else if (productoMay.includes("COMPRAR"))
         return "Comprar.png";
+      else if (productoMay.includes("PESCAR"))
+        return "pescar.jpeg";
       else
         return "";
 

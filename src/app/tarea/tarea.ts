@@ -152,6 +152,8 @@ export class Tarea
         return 'derby';
       case 'ARCE':
         return 'arce';
+        case 'ARDILLAS':
+          return 'ardillas';
       default:
         if (aPara.startsWith('8') && aPara.length > 1)
           return 'feria'
