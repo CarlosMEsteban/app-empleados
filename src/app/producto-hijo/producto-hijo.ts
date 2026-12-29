@@ -64,6 +64,7 @@ export class ProductoHijo {
   menosUno(cproductoId: string)
   {
     this.productoServicio.modificarTengo(this.productoDeLista.getNombre(), -1);
+    this.productoDeLista.setTengo(- 1);
   }
 
 }
